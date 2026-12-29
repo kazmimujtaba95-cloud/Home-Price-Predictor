@@ -1,8 +1,6 @@
 # 🏠 Logical House Price Predictor
 
-[![Streamlit App](https://shields.io)](https://streamlit.app)
-[![Python](https://shields.io)](https://python.org)
-[![Pandas](https://shields.io)](https://pydata.org)
+[![Open in Streamlit](https://shields.io)](https://logical-home-price-predictor.streamlit.app/)
 
 An interactive web application built with **Streamlit** that estimates the market valuation of residential properties in **Pakistani Rupees (PKR)** based on land size (in Marlas), number of floors, and core structural features.
 
